@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.5"
+  version: "2.6.0"
 
 package:
   name: c4dynamics
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/c4dynamics/c4dynamics-${{ version }}.tar.gz
-  sha256: e238175b87183770ef43555f67cc35577868623df56dce7a0cc8e36a8742a3b6
+  sha256: e240a7ca9a4baa210ee5cb5d64f054e6b30517afdf8d5fa51e3a7884ca3322b0
 
 build:
   number: 0
